@@ -8,8 +8,6 @@ Resource    ../variables/config.resource
 *** Variables ***
 ${BASE_URL}    value
 
-
-
 *** Keywords ***
 
 Configure Environment
