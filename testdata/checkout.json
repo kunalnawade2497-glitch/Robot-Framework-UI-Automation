@@ -1,0 +1,14 @@
+{
+    "standard_checkout": {
+        "product_name": "Sauce Labs Backpack",
+        "first_name": "Kunal",
+        "last_name": "Nawade",
+        "postal_code": "411001"
+    },
+    "alternate_checkout": {
+        "product_name": "Sauce Labs Bike Light",
+        "first_name": "Test",
+        "last_name": "User",
+        "postal_code": "411002"
+    }
+}

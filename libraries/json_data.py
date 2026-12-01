@@ -1,22 +1,20 @@
-
 import json
 from pathlib import Path
 
 
-def get_user_data(user_type):
+def get_test_data(file_name, data_key):
+    project_root = Path(__file__).resolve().parent.parent
+    file_path = project_root / "testdata" / file_name
 
-    file_path = (
-        Path(__file__).resolve().parent.parent
-        / "testdata"
-        / "users.json"
-    )
+    if not file_path.is_file():
+        raise FileNotFoundError(f"Test data file not found: {file_path}")
 
     with open(file_path, "r", encoding="utf-8") as file:
         data = json.load(file)
 
-    if user_type not in data:
+    if data_key not in data:
         raise ValueError(
-            f"User type '{user_type}' not found"
+            f"Data key '{data_key}' not found in {file_name}"
         )
 
-    return data[user_type]
+    return data[data_key]

@@ -4,6 +4,7 @@ Library    Browser
 
 Resource    ../../resources/common/browser_setup.resource
 Resource    ../../resources/common/assertions.resource
+Resource    ../../resources/pages/inventory_page.resource
 
 Library    ../../libraries/json_data.py
 
@@ -30,6 +31,11 @@ Login With Credentials
     Enter Password    ${password}
     Click Login Button
 
+Loging In To Application
+    [Arguments]     ${user_name}   ${password}
+    Open Application
+    Login With Credentials    ${user_name}    ${password}
+    Verify Inventory Page Is Displayed
 
 *** Keywords ***
 Verify Login Scenario
