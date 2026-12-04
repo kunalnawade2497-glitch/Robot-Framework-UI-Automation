@@ -1,0 +1,19 @@
+# Python virtual environment
+../.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Robot Framework results
+results/*
+!results/.gitkeep
+
+# IDE
+.idea/
+
+# Environment variables
+.env
+
+.pabotsuitenames

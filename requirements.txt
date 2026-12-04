@@ -1,0 +1,8 @@
+# Core test automation framework
+robotframework
+
+# Playwright-powered browser automation
+robotframework-browser
+
+# use for parallal execution
+robotframework-pabot

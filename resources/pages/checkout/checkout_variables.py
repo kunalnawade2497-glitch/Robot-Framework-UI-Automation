@@ -1,0 +1,16 @@
+# Checkout page locators
+FIRST_NAME_INPUT = "//input[@data-test='firstName']"
+LAST_NAME_INPUT = "//input[@data-test='lastName']"
+POSTAL_CODE_INPUT = "//input[@data-test='postalCode']"
+CONTINUE_BUTTON = "//input[@data-test='continue']"
+FINISH_BUTTON = "//button[@data-test='finish']"
+CANCEL_BUTTON = "//button[@data-test='cancel']"
+CHECKOUT_TITLE = "//span[@data-test='title']"
+SUCCESS_MESSAGE = "//h2[@data-test='complete-header']"
+ORDER_DISPATCH_MESSAGE = "//div[@data-test='complete-text']"
+ITEM_TOTAL = "//div[@data-test='subtotal-label']"
+TAX_AMOUNT = "//div[@data-test='tax-label']"
+TOTAL_AMOUNT = "//div[@data-test='total-label']"
+OVERVIEW_ITEMS = "//div[@class='cart_item']"
+ERROR_MESSAGE = "//h3[@data-test='error']"
+

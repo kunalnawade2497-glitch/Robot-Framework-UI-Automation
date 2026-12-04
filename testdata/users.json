@@ -1,0 +1,21 @@
+
+{
+    "valid_user": {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expected_result": "success",
+        "expected_value": "inventory.html"
+    },
+    "invalid_user": {
+        "username": "wrong_user",
+        "password": "wrong_password",
+        "expected_result": "error",
+        "expected_value": "Username and password do not match"
+    },
+    "locked_user": {
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "expected_result": "error",
+        "expected_value": "Sorry, this user has been locked out."
+    }
+}
