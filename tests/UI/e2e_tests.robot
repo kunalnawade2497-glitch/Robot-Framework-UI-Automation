@@ -16,7 +16,7 @@ TC_001:Verify Complete Purchase Flow
         Open Application
 
         # Step 1: Login
-        Loging In To Application   standard_user    secret_sauce
+        Login To Application   standard_user    secret_sauce
 
         Add Product To Cart    ${checkout}[product_name]
 

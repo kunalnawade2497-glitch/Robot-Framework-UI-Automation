@@ -5,7 +5,9 @@ Documentation    End-to-end cart test scenarios.
 Resource    ../../resources/pages/cart/cart_page.resource
 
 Test Setup        Prepare Cart Test
-Test Teardown     Run Keyword And Ignore Error    Close Browser Session
+Test Teardown    Run Keywords
+...              Run Keyword If Test Failed    Capture Failure Screenshot
+...              AND    Close Browser Session
 
 *** Test Cases ***
 

@@ -5,7 +5,9 @@ Documentation    End-to-end checkout test scenarios.
 Resource    ../../resources/pages/checkout/checkout_page.resource
 
 Test Setup       Prepare Checkout Test
-Test Teardown    Run Keyword And Ignore Error    Close Browser Session
+Test Teardown    Run Keywords
+...              Run Keyword If Test Failed    Capture Failure Screenshot
+...              AND    Close Browser Session
 
 *** Test Cases ***
 
