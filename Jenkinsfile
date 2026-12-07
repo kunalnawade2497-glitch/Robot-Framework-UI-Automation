@@ -4,12 +4,14 @@ pipeline {
 
     stages {
 
+        // Stage 1: Verify Python installation
         stage('Check Python') {
             steps {
                 bat 'C:\\Python314\\python.exe --version'
             }
         }
 
+        // Stage 2: Remove previous test results
         stage('Prepare Test Results') {
             steps {
                 bat '''
@@ -19,6 +21,7 @@ pipeline {
             }
         }
 
+        // Stage 3: Execute all Robot Framework test suites
         stage('Run All Test Cases') {
             steps {
                 bat '''
@@ -26,20 +29,25 @@ pipeline {
                 '''
             }
         }
-
     }
 
+    // Publish results after execution
     post {
         always {
-            publishHTML(target: [
-                allowMissing: true,
-                alwaysLinkToLastBuild: true,
-                keepAll: true,
-                reportDir: 'results',
-                reportFiles: 'report.html,log.html',
-                reportName: 'Robot Framework Report',
-                reportTitles: 'Summary,Execution Log'
-            ])
+            script {
+                if (fileExists('results/output.xml')) {
+
+                    robot(
+                        outputPath: 'results',
+                        outputFileName: 'output.xml',
+                        reportFileName: 'report.html',
+                        logFileName: 'log.html'
+                    )
+
+                } else {
+                    echo 'Robot Framework output.xml was not generated.'
+                }
+            }
         }
     }
 }
